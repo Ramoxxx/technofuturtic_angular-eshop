@@ -1,0 +1,28 @@
+:host {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    display: block;
+    background-color: darkorange;
+    color: white;
+    font-weight: bold;
+    border:2px solid orange;
+
+    border-radius: 40px;
+    padding: 40px;
+
+  text-align: center;box-shadow: 1px 0px 97px 50px rgba(204, 99, 0, 1);
+  -webkit-box-shadow: 1px 0px 97px 50px rgba(204, 99, 0, 1);
+
+    .actions {
+      margin: 20px 0 0 0;
+    }
+
+    button {
+      margin: 0 5px;
+    }
+    button.cancel {
+      background-color: darkred;
+    }
+}

@@ -1,0 +1,45 @@
+:host
+{
+    width:25%;
+
+    .card{      
+      align-items: center;
+      gap: 1rem;
+    //   width: 25%;
+      padding: 1rem;
+      transition: transform 0.5s ease-in-out;
+      box-shadow: 0px 0px 8px 4px rgba(0, 0, 0, 0.3);
+-webkit-box-shadow: 0px 0px 8px 4px rgba(0, 0, 0, 0.3);
+
+      text-align: center;
+
+      background-color: darkcyan;
+      color: white;
+
+      border-radius: 10px;
+
+      cursor: pointer;
+
+      h3 {
+        text-align: center;
+        border-bottom:1px dashed white;
+              
+        height: 40px;
+        font-size: 16px;
+        overflow: hidden;
+        margin-bottom: 10px;
+
+        }
+
+
+      img {
+        width: 100%;
+        border: 2px solid darkgrey;
+        border-radius: 5px;
+      }
+    }
+
+    .card:hover{
+      transform: scale(1.1);
+    }
+}

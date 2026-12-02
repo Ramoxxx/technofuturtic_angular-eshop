@@ -1,0 +1,15 @@
+<button routerLink="/product">Back</button>
+<h3>{{ product().name }}</h3>
+<h4>{{ product().price | money}}</h4>
+<img [src]="product().imageUrl" alt="game visual" />
+<div>{{ product().description }}</div>
+<div class="actions">
+    <button class="add-to-cart" (click)="addToCart()">🛒</button>
+    <button class="delete" (click)="askDeletion()">❌</button>
+</div>
+@if (askDelete()) {
+    <app-dialog
+      [productName]="product().name"
+      (confirm)="handleConfirm($event);"
+    />
+}

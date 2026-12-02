@@ -1,0 +1,33 @@
+:host {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+    text-align: center;
+}
+
+img {
+    border: 2px solid darkcyan;
+    border-radius: 10px;
+    box-shadow: 0px 0px 8px 4px rgba(0, 0, 0, 0.3);
+  -webkit-box-shadow: 0px 0px 8px 4px rgba(0, 0, 0, 0.3);
+}
+.actions {
+  text-align: center;
+  width: 100%;
+  background-color: #eee;
+  border-radius: 20px;
+}
+.actions button {
+  margin:20px auto;
+  display: block;
+}
+.actions button.add-to-cart {
+  background-color: #b6e0e0;
+  font-size: 40px;
+}
+.actions button.add-to-cart:hover {
+  background-color: white;
+}
+
+
