@@ -6,7 +6,8 @@
     font-family: Arial, Helvetica, sans-serif;
 }
 
-button {
+button,
+input[type="submit"],{
     padding: 0.5rem;
     background-color: darkcyan;
     color: white;
@@ -18,7 +19,8 @@ button {
 
     border:2px solid white;
 }
-button:hover {
+button:hover,
+input[type="submit"]:hover {
   background-color: white;
   border-color: darkcyan;
   color: darkcyan;

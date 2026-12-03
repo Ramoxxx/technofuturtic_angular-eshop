@@ -4,7 +4,7 @@ import { ProductDetailsDto } from '../../models/product.model';
 import { Router, RouterLink } from '@angular/router';
 import { MoneyPipe } from '../../pipes/money-pipe/money-pipe';
 import { DialogComponent } from '../../components/dialog.component/dialog.component';
-import { CartService } from '../../services/cart.service';
+import CartService from '../../services/cart.service';
 
 @Component({
   imports: [RouterLink, MoneyPipe, DialogComponent],

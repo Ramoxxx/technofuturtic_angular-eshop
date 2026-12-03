@@ -1,24 +1,69 @@
 :host {
-  display: flex;
-  flex-direction: column;
-  min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
 
-  header {
-    background-color: darkcyan;
-    color: white;
-    text-align: center;
-    padding: 1rem;
-  }
+    color: darkcyan;
 
-  main {
-    flex: 1;
-    padding: 2rem;
-  }
+    header {
+        background-color: darkcyan;
+        color: white;
+        text-align: center;
+        padding: 1rem;
+    }
 
-  footer {
-    text-align: center;
-    padding: 1rem;
-    background-color: darkgray;
-  }
+
+    .cart {
+        z-index: 9999;
+        background: lightgrey;
+        color: darkcyan;
+        position: absolute;
+        width: 50px;
+        height: 50px;
+        right: 8px;
+        top: 8px;
+        line-height: 50px;
+        border: 2px solid darkcyan;
+        border-radius: 20%;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    nav ul {
+        padding:20px 10px;
+        width: 100%;
+        text-align: center;
+    }
+
+    nav ul li {
+        display: inline-block;
+        margin: 0 10px;
+    }
+
+    nav ul li a {
+        text-decoration: none;
+        background: darkcyan;
+        color: white;
+        border-radius: 15px;
+        padding: 10px 15px;
+        border:2px solid white;
+        transition: background 0.3s;
+    }
+    nav ul li a:hover {
+        color: darkcyan;
+        background: white;
+        border-color:darkcyan;
+    }
+
+    main {
+        flex: 1;
+        padding: 2rem;
+    }
+
+    footer {
+        text-align: center;
+        padding: 1rem;
+        background-color: darkgray;
+        color: white;
+    }
 }
- 

@@ -1,13 +1,18 @@
 <header>
-  <h1>Intro Angular</h1>
+  <h1>{{ title() }}</h1>
+  <div class="cart">🛒 {{ _cartService.items_count() }}</div>
 </header>
-<nav>
 
+<nav>
+  <ul>
+    <li><a routerLink="product">List games</a></li>
+    <li><a routerLink="create">Add game</a></li>
+  </ul>
 </nav>
+
 <main>
   <router-outlet></router-outlet>
 </main>
 <footer>
-  <p>Technofutur</p>
+  <p>{{ footer_title() }}</p>
 </footer>
- 

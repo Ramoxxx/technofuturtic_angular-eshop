@@ -53,6 +53,10 @@ export class ProductService {
     }
 
     delete(id: number) {
-      this._products.set(this._products().filter(p => p.id !== id));
+        this._products.set(this._products().filter(p => p.id !== id));
+    }
+
+    add(product: ProductDetailsDto) {
+        this._products.update(products => [...products, product]);
     }
 }
