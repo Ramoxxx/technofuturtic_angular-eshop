@@ -1,0 +1,61 @@
+:host {
+    text-align: center;
+
+    ul.errors {
+        list-style: none;
+        margin-bottom:20px;
+    }
+    .error {
+        color: darkred;
+    }
+
+    form {
+        max-width: 400px;
+        border: 1px solid darkcyan;
+        margin: 0 auto;
+        border-radius: 10px;
+        overflow: hidden;
+
+        .formTitle {
+            margin:0;
+            padding:10px;
+            background-color: darkcyan;
+            color: white;
+            font-weight: bold;
+            text-transform: uppercase;
+
+        }
+
+        .formContent {
+            padding:20px;
+
+            .formField {
+                margin: 20px 10px;
+                text-align: right;
+
+
+                label {
+                    width: 25%;
+                    vertical-align: top;
+                }
+                input,
+                textarea {
+                    width: 75%;
+                    margin-left:10px;
+
+                }
+                img.preview {
+                    max-width: 100%;
+                    height:auto;
+                    margin: 10px 0 0 0;
+                    border:2px solid darkcyan;
+                    border-radius: 10px;
+                }
+            }
+            input[type="submit"]:disabled {
+                opacity: 0.5;
+                pointer-events: none;
+            }
+        }
+    }
+}

@@ -1,0 +1,43 @@
+<form id="createForm">
+    <div class="formTitle">Add a game</div>
+
+    <div class="formContent">
+        <div class="formField">
+            <label for="productName">Name :</label>
+            <input id="productName" type="text" [formField]="formCreateProduct.name" />
+        </div>
+        <div class="formField">
+            <label for="productPrice">Price :</label>
+            <input id="productPrice" type="number" [formField]="formCreateProduct.price" />
+        </div>
+        <div class="formField">
+            <label for="productDescription">Desc. :</label>
+            <textarea id="productDescription" [formField]="formCreateProduct.description"></textarea>
+        </div>
+        <div class="formField">
+            <label for="productVisual">Img. url :</label>
+            <input id="productVisual" type="text" [formField]="formCreateProduct.imageUrl" />
+            <img class="preview"
+                 [src]="formCreateProduct.imageUrl().value()"
+                alt="Game visual preview"
+            />
+
+        </div>
+
+        <ul class="errors">
+            @for (error of formCreateProduct.name().errors(); track error) {
+                @if (error.kind !== 'required') {
+                    <li class="error">{{ error.message }}</li>
+                }
+            }
+            @for (error of formCreateProduct.price().errors(); track error) {
+                <li class="error">{{ error.message }}</li>
+            }
+        </ul>
+
+        <input type="submit" (click)="submitFormCreateProduct($event)" [disabled]="formCreateProduct().invalid()"  />
+
+    </div>
+
+</form>
+
